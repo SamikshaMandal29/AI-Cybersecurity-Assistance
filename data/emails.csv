@@ -1,0 +1,18 @@
+import pandas as pd
+
+# Sample email dataset
+emails = {
+    "text": [
+        "Urgent! Your account will be suspended. Click here.",
+        "Meeting scheduled for tomorrow at 10 AM.",
+        "Congratulations! You won a lottery. Claim now.",
+        "Reminder: Submit your project report by Friday.",
+        "Your bank account has been compromised. Verify immediately."
+    ],
+    "label": [1, 0, 1, 0, 1]  # 1 = phishing, 0 = safe
+}
+
+df = pd.DataFrame(emails)
+df.to_csv("data/emails.csv", index=False)
+
+print("emails.csv created successfully!")

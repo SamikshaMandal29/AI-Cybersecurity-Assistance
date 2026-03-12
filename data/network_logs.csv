@@ -1,0 +1,14 @@
+import pandas as pd
+
+# Sample network traffic data
+data = {
+    "src_ip": ["192.168.1.10", "192.168.1.11", "192.168.1.12", "10.0.0.5", "172.16.0.3"],
+    "dst_ip": ["192.168.1.20", "192.168.1.21", "192.168.1.22", "10.0.0.8", "172.16.0.7"],
+    "packet_size": [500, 1500, 200, 3000, 450],
+    "duration": [2, 5, 1, 10, 3]
+}
+
+df = pd.DataFrame(data)
+df.to_csv("data/network_logs.csv", index=False)
+
+print("network_logs.csv created successfully!")
